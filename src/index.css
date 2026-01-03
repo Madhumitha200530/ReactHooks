@@ -1,0 +1,141 @@
+:root {
+  --lavender: #e6e6fa;
+  --lavender-light: #f4f1fb;
+  --african-violet: #b284be;
+  --african-violet-dark: #7b4f8b;
+  --text-dark: #2b193d;
+  --white: #ffffff;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: var(--lavender-light);
+  color: var(--text-dark);
+}
+
+
+.app {
+  height: 100vh;
+  display: flex;
+}
+
+.sidebar {
+  width: 260px;
+  background-color: var(--african-violet-dark);
+  padding: 16px;
+  color: white;
+}
+
+.sidebar h2 {
+  margin-bottom: 16px;
+  font-size: 28px;
+  color: var(--lavender);
+}
+
+/* Sidebar buttons */
+.sidebar button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 8px;
+  background: transparent;
+  border: none;
+  color: #f3e8ff;
+  text-align: left;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.sidebar button:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.sidebar .active {
+  background-color: var(--lavender);
+  color: var(--text-dark);
+}
+
+/* Main panel */
+.main {
+  flex: 1;
+  padding: 28px;
+  background-color: var(--lavender-light);
+}
+
+/* Lab card */
+.lab-card {
+  width: 85%;  
+  max-height: auto;
+  background-color: var(--lavender-light);
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+/* ===== Theme Overrides ===== */
+.lab-card.light {
+  background-color: var(--lavender-light);
+  color: var(--text-dark);
+}
+
+.lab-card.dark {
+  background-color: #2b193d;
+  color: #f4f1fb;
+}
+
+.lab-card input{
+  background-color: white;
+  color: var(--text-dark);
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 5px;
+}
+
+.lab-card.dark input {
+  background-color: #3a2559;
+  color: white;
+  border: 1px solid #b284be;
+  border-radius: 8px;
+  padding: 5px;
+}
+
+
+.lab-card.dark button {
+  background-color: #b284be;
+}
+
+.lab-card ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+.lab-card checkbox
+
+input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 260px;
+  margin-top: 6px;
+}
+
+button {
+  padding: 8px 14px;
+  background-color: var(--african-violet);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
